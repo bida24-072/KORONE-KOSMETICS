@@ -1,58 +1,31 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Korone Kosmetics | Shop</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-
-    <header>
-        <div class="logo">KORONE</div>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="shop.html">Shop</a></li>
-                <li><a href="tutorials.html">Tutorials</a></li>
-                <li><a href="about.html">Why Korone</a></li>
-            </ul>
-        </nav>
-        <div class="cart-icon" onclick="checkoutWhatsApp()">
-            🛒 Cart <span id="cart-count">0</span>
-        </div>
-    </header>
-
-    <div class="container">
-        <aside class="sidebar">
-            <h3>Categories</h3>
-            <button class="active">All Products</button>
-            <button>Hair Care</button>
-            <button>Skin Care</button>
-            <button onclick="window.location.href='specials.html'" style="background-color: #ffcc00; border-color: #ffcc00; color: black;">Student Special (7% Off)</button>
-        </aside>
-
         <main>
             <h2 style="color: var(--primary-brown); margin-bottom: 20px;">Our Products</h2>
+            
+            <!-- Currency Toggle Button -->
+            <div style="margin-bottom: 20px;">
+                <button id="currency-btn" onclick="toggleCurrency()" style="background-color: white; border: 2px solid var(--primary-brown); color: var(--primary-brown); padding: 8px 15px; border-radius: 5px; cursor: pointer; font-weight: bold;">
+                    💵 Switch to USD ($)
+                </button>
+            </div>
+
             <div class="grid">
                 
                 <!-- Product 1 -->
                 <div class="product-card">
-                    <!-- Placeholder for Hot Oil Treatment -->
                     <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?q=80&w=1000&auto=format&fit=crop" alt="Hot Oil Treatment">
                     <h3>Hot Oil Treatment</h3>
                     <p>Leak breakage, boost growth & thickness.</p>
-                    <p><strong>P150.00</strong></p>
+                    <!-- Added span with data-bwp attribute -->
+                    <p><strong>Price: <span class="price" data-bwp="150">P150.00</span></strong></p>
                     <button onclick="addToCart('Hot Oil Treatment', 150)">Add to Cart</button>
                 </div>
 
                 <!-- Product 2 -->
                 <div class="product-card">
-                     <!-- Placeholder for Detox Mask -->
                     <img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?q=80&w=1000&auto=format&fit=crop" alt="Detox Mask">
                     <h3>Detox Mask</h3>
                     <p>Fights dandruff, soothes scalp, and clears dead skin.</p>
-                    <p><strong>P120.00</strong></p>
+                    <p><strong>Price: <span class="price" data-bwp="120">P120.00</span></strong></p>
                     <button onclick="addToCart('Detox Mask', 120)">Add to Cart</button>
                 </div>
 
@@ -61,23 +34,9 @@
                     <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?q=80&w=1000&auto=format&fit=crop" alt="Body Care">
                     <h3>Body Care Scrub</h3>
                     <p>For dark elbows, knees, and underarms.</p>
-                    <p><strong>P100.00</strong></p>
+                    <p><strong>Price: <span class="price" data-bwp="100">P100.00</span></strong></p>
                     <button onclick="addToCart('Body Care Scrub', 100)">Add to Cart</button>
                 </div>
 
             </div>
         </main>
-    </div>
-
-    <footer>
-        <p>Contact us: +267 716 28592 | Gaborone, Botswana</p>
-        <p>Follow us: 
-            <a href="#" target="_blank">Facebook</a> | 
-            <a href="#" target="_blank">Instagram</a> | 
-            <a href="#" target="_blank">TikTok</a>
-        </p>
-    </footer>
-
-    <script src="script.js"></script>
-</body>
-</html>

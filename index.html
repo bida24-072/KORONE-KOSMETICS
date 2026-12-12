@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korone Kosmetics | Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">KORONE</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="tutorials.html">Tutorials</a></li>
+                <li><a href="about.html">Why Korone</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon" onclick="checkoutWhatsApp()">
+            🛒 Cart <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Side Buttons -->
+        <aside class="sidebar">
+            <h3>Quick Links</h3>
+            <button onclick="window.location.href='shop.html'">Shop All</button>
+            <button onclick="window.location.href='specials.html'">Specials & Discounts</button>
+            <button onclick="window.location.href='tutorials.html'">Hair Tutorials</button>
+            <button onclick="window.location.href='about.html'">Why Choose Us</button>
+            <button onclick="checkoutWhatsApp()" style="background-color: #25D366; color: white; border: none;">Order via WhatsApp</button>
+        </aside>
+
+        <!-- Main Content -->
+        <main>
+            <section class="hero">
+                <h1>Perfecting Your Crown</h1>
+                <p>Premium, proudly Botswana-made cosmetics for your hair and skin. Embrace your natural beauty.</p>
+                <button class="btn-primary" onclick="window.location.href='shop.html'">Browse Our Stock</button>
+            </section>
+
+            <section>
+                <h2 style="color: var(--primary-brown); margin-bottom: 20px;">Why People Use Korone</h2>
+                <div class="grid">
+                    <div class="product-card" style="padding: 20px;">
+                        <h3>Proudly Made in Botswana</h3>
+                        <p>Locally sourced and manufactured, supporting our community while delivering world-class quality.</p>
+                    </div>
+                    <div class="product-card" style="padding: 20px;">
+                        <h3>Targets Real Issues</h3>
+                        <p>From dandruff and dry skin to sun damage, our Detox masks and Hot Oil treatments are formulated to heal.</p>
+                    </div>
+                    <div class="product-card" style="padding: 20px;">
+                        <h3>Student Friendly</h3>
+                        <p>We offer 7% off for all students who purchase using their student cards. Self-care on a budget!</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>Contact us: +267 716 28592 | Gaborone, Botswana</p>
+        <p>Follow us: 
+            <a href="#" target="_blank">Facebook</a> | 
+            <a href="#" target="_blank">Instagram</a> | 
+            <a href="#" target="_blank">TikTok</a>
+        </p>
+        <p>&copy; 2023 Korone Kosmetics. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

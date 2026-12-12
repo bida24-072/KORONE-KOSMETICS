@@ -222,3 +222,15 @@ footer a { color: #f0d5b6; margin: 0 10px; }
     header { flex-direction: column; gap: 10px; }
     nav ul { flex-wrap: wrap; justify-content: center; }
 }
+/* Currency Toggle Button Responsiveness */
+#currency-btn:hover {
+    background-color: var(--bg-cream) !important;
+    transition: 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    #currency-btn {
+        width: 100%;
+        text-align: center;
+    }
+}

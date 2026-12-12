@@ -46,3 +46,34 @@ function checkoutWhatsApp() {
 document.addEventListener('DOMContentLoaded', () => {
     updateCartCount();
 });
+// --- CURRENCY CONVERTER LOGIC ---
+// Assuming an exchange rate of 1 BWP = 0.073 USD (You can update this as needed)
+const exchangeRate = 0.073; 
+let isUSD = false;
+
+function toggleCurrency() {
+    const priceElements = document.querySelectorAll('.price');
+    const toggleBtn = document.getElementById('currency-btn');
+
+    isUSD = !isUSD; // Toggle the state
+
+    priceElements.forEach(el => {
+        const bwpPrice = parseFloat(el.getAttribute('data-bwp'));
+        
+        if (isUSD) {
+            // Convert to USD and format to 2 decimal places
+            const usdPrice = (bwpPrice * exchangeRate).toFixed(2);
+            el.innerText = `$${usdPrice}`;
+        } else {
+            // Revert back to BWP
+            el.innerText = `P${bwpPrice.toFixed(2)}`;
+        }
+    });
+
+    // Update the button text
+    if (isUSD) {
+        toggleBtn.innerText = "🇧🇼 Switch to BWP (P)";
+    } else {
+        toggleBtn.innerText = "💵 Switch to USD ($)";
+    }
+}

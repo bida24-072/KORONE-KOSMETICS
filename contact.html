@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korone Kosmetics | Contact Us</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">KORONE</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="tutorials.html">Tutorials</a></li>
+                <li><a href="about.html">Why Korone</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon" onclick="checkoutWhatsApp()">
+            🛒 Cart <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Side Buttons -->
+        <aside class="sidebar">
+            <h3>Get in Touch</h3>
+            <button onclick="checkoutWhatsApp()" style="background-color: #25D366; color: white; border: none;">Chat on WhatsApp</button>
+            <button onclick="window.location.href='shop.html'">Browse Products</button>
+            <button onclick="window.location.href='specials.html'">Student Specials</button>
+        </aside>
+
+        <!-- Main Content -->
+        <main>
+            <h2 style="color: var(--primary-brown); margin-bottom: 20px;">Contact Korone Kosmetics</h2>
+            
+            <div class="grid">
+                <!-- Contact Information Card -->
+                <div class="product-card" style="padding: 30px; text-align: left;">
+                    <h3 style="margin-bottom: 15px;">Business Details</h3>
+                    
+                    <p style="margin-bottom: 10px;"><strong>📍 Location:</strong><br>Gaborone, Botswana</p>
+                    
+                    <p style="margin-bottom: 10px;"><strong>📞 Phone / WhatsApp:</strong><br>+267 716 28592</p>
+                    
+                    <p style="margin-bottom: 10px;"><strong>🕒 Operating Hours:</strong><br>
+                    Monday to Saturday: 8am - 6pm<br>
+                    Sunday: 8am - 1pm</p>
+
+                    <p style="margin-bottom: 10px;"><strong>🌐 Social Media:</strong><br>
+                        <a href="#" target="_blank" style="color: var(--primary-brown); text-decoration: underline;">Facebook</a> | 
+                        <a href="#" target="_blank" style="color: var(--primary-brown); text-decoration: underline;">Instagram</a> | 
+                        <a href="#" target="_blank" style="color: var(--primary-brown); text-decoration: underline;">TikTok</a>
+                    </p>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="product-card" style="padding: 30px;">
+                    <h3 style="margin-bottom: 15px;">Send Us a Message</h3>
+                    <form id="contactForm" onsubmit="sendMessage(event)">
+                        <div style="margin-bottom: 15px; text-align: left;">
+                            <label for="name" style="display: block; margin-bottom: 5px; font-weight: bold; color: var(--text-dark);">Your Name:</label>
+                            <input type="text" id="name" required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; font-family: inherit;">
+                        </div>
+                        
+                        <div style="margin-bottom: 15px; text-align: left;">
+                            <label for="email" style="display: block; margin-bottom: 5px; font-weight: bold; color: var(--text-dark);">Your Email:</label>
+                            <input type="email" id="email" required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; font-family: inherit;">
+                        </div>
+                        
+                        <div style="margin-bottom: 15px; text-align: left;">
+                            <label for="message" style="display: block; margin-bottom: 5px; font-weight: bold; color: var(--text-dark);">Message:</label>
+                            <textarea id="message" rows="4" required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; font-family: inherit; resize: vertical;"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary" style="width: 100%;">Send via WhatsApp</button>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>Contact us: +267 716 28592 | Gaborone, Botswana</p>
+        <p>Follow us: 
+            <a href="#" target="_blank">Facebook</a> | 
+            <a href="#" target="_blank">Instagram</a> | 
+            <a href="#" target="_blank">TikTok</a>
+        </p>
+        <p>&copy; 2026 Korone Kosmetics. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    
+    <!-- Inline script specific to the contact form -->
+    <script>
+        function sendMessage(event) {
+            event.preventDefault(); // Prevent actual form submission
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            
+            const phoneNumber = "26771628592"; // Business WhatsApp
+            
+            // Construct the message
+            const text = `Hello Korone Kosmetics!%0A%0AMy name is ${name} (${email}).%0A%0A${message}`;
+            
+            // Open WhatsApp with the pre-filled message
+            window.open(`https://wa.me/${phoneNumber}?text=${text}`, '_blank');
+            
+            // Clear the form
+            document.getElementById('contactForm').reset();
+        }
+    </script>
+</body>
+</html>

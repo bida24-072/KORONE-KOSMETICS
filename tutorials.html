@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korone Kosmetics | Tutorials</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">KORONE</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="tutorials.html">Tutorials</a></li>
+                <li><a href="about.html">Why Korone</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon" onclick="checkoutWhatsApp()">
+            🛒 Cart <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <h3>Video Guides</h3>
+            <button>How to use Hot Oil</button>
+            <button>Detox Mask Application</button>
+            <button>Body Care Routine</button>
+            <button onclick="checkoutWhatsApp()" style="background-color: #25D366; color: white; border: none;">Get Personalized Advice</button>
+        </aside>
+
+        <main>
+            <h2 style="color: var(--primary-brown); margin-bottom: 20px;">Self Care & Styling Tutorials</h2>
+            <div class="grid">
+                <div class="product-card" style="padding: 20px;">
+                    <h3>Detox December Routine</h3>
+                    <p>Learn how to properly apply the Korone Detox mask to relieve dandruff and sun damage. Watch our step-by-step guide.</p>
+                    <button style="background-color: var(--primary-brown);" onclick="alert('Video coming soon!')">Watch Video</button>
+                </div>
+                <div class="product-card" style="padding: 20px;">
+                    <h3>Rich Looking Hair</h3>
+                    <p>Discover the secrets of using our Hot Oil Treatment to prevent breakage and stimulate growth for that perfect crown.</p>
+                    <button style="background-color: var(--primary-brown);" onclick="alert('Video coming soon!')">Watch Video</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>Contact us: +267 716 28592 | Gaborone, Botswana</p>
+        <p>Follow us: 
+            <a href="#" target="_blank">Facebook</a> | 
+            <a href="#" target="_blank">Instagram</a> | 
+            <a href="#" target="_blank">TikTok</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
